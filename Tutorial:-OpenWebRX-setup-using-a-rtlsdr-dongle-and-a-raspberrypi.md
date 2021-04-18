@@ -7,15 +7,15 @@ This tutorial shows the steps to set up a web-based SDR station using Yocto, a r
 ## Important note
 
 This setup should not be connected straight to the internet, as it is unsecure:
-* The OpenWebRX is an abandoned project, no patches or improvements are expected.
-* Python2 is an abandoned project.
+* [OpenWebRX](https://github.com/ha7ilm/openwebrx) is an abandoned project, no patches or improvements are expected.
+* [Python2](https://www.python.org/doc/sunset-python-2/) is an abandoned project.
 * The image starts with an SSH server, but without a root password. Should be used only in secure networks (local networks or over VPN connections).
 * The tutorial uses the root account to run the server - this is a bad idea.
 * Use at your own risk.
 
 ## Building the image
 
-* Save the following text into a file called `sdr.yml`.
+* We'll use [yocto](https://www.yoctoproject.org/) and [kas](https://kas.readthedocs.io/en/latest/userguide.html) to build the image. Save the following text into a file called `sdr.yml`.
 
 ```yaml
 header:
