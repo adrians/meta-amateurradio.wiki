@@ -19,7 +19,7 @@ This setup should not be connected straight to the internet, as it is unsecure:
 
 ```yaml
 header:
-  version: 9
+  version: 11
 
 machine: raspberrypi4-64
 distro: poky
@@ -55,13 +55,7 @@ repos:
   meta-amateurradio:
     url: https://github.com/adrians/meta-amateurradio/
     path: poky/meta-amateurradio
-    refspec: master
-
-bblayers_conf_header:
-  standard: |
-    POKY_BBLAYERS_CONF_VERSION = "2"
-    BBPATH = "${TOPDIR}"
-    BBFILES ?= ""
+    refspec: dunfell
 
 local_conf_header:
   standard: |
